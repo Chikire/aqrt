@@ -8,6 +8,8 @@ import math
 
 @click.command()
 @click.option("--n", type=int, required=True, help="Number for which the square root should be calculated")
+if number < 0:
+  raise Exception("n should not a positive number")
 def main(n):
     print(math.sqrt(n))
 
